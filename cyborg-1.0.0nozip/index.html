@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist</title>
+    <!-- Bootstrap CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header-area bg-dark py-3 d-flex justify-content-between align-items-center px-4">
+        <!-- Logo -->
+        <div class="logo">
+            <a href="details.html" class="ms-2" aria-label="Home">
+                <img src="lg.png" alt="PRISM" style="height: 40px;">
+            </a>
+        </div>
+
+        <!-- Search -->
+        <form id="searchForm" class="d-flex align-items-center w-50" role="search" onsubmit="return false;">
+            <input type="text" id="searchInput" placeholder="Search for products..." class="form-control"
+                aria-label="Search for products" />
+            <button class="btn btn-primary ms-2" type="submit" id="searchButton" aria-label="Search products">
+                <i class="fas fa-search"></i>
+            </button>
+        </form>
+
+        <!-- Navigation Icons -->
+        <div class="d-flex align-items-center gap-3">
+            <!-- Dark Mode -->
+            <button id="darkModeToggle" class="btn btn-outline-light" aria-pressed="false"
+                aria-label="Toggle dark mode">
+                <i id="darkModeIcon" class="fas fa-moon"></i>
+            </button>
+
+            <!-- Refresh -->
+            <button id="refreshButton" class="btn btn-outline-light" title="Refresh products">
+                <i class="fas fa-sync-alt"></i>
+            </button>
+
+            <!-- Profile -->
+            <a href="profile.html" class="ms-2" aria-label="User profile">
+                <img src="assets/images/profile-icon.svg" alt="Profile Icon" style="width: 34px;">
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container mt-4">
+        <section class="text-center mb-5">
+            <h1 class="display-5">My Wishlist</h1>
+            <p class="lead">Here are the products you've saved.</p>
+        </section>
+
+        <section id="wishlist-items" class="row justify-content-center">
+    <!-- Wishlist items will be dynamically inserted here -->
+</section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2025 PrismPick. All rights reserved.</p>
+            <p class="small">Product data curated via AI. PrismScore™ is a proprietary value metric.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/scriptlist.js" defer></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

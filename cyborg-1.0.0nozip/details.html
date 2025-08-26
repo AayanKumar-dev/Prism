@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Prism</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="assets/css/sidebar.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+<header class="header-area bg-dark py-3 d-flex justify-content-between align-items-center px-4">
+<script src="java.js" defer></script>
+        <div class="logo">
+            <a href="details.html" class="ms-2" aria-label="Home">
+                <img src="lg.png" alt="PRISM" style="height: 40px;">
+            </a>
+        </div>
+        <form id="searchForm" class="d-flex align-items-center w-50" role="search" onsubmit="return false;">
+            <input type="text" id="searchInput" placeholder="Search for products..." class="form-control"
+                aria-label="Search for products" />
+            <button class="btn btn-primary ms-2" type="submit" id="searchButton" aria-label="Search products">
+                <i class="fas fa-search"></i>
+            </button>
+        </form>
+        <div class="d-flex align-items-center gap-3">
+            <button id="darkModeToggle" class="btn btn-outline-light" aria-pressed="false"
+                aria-label="Toggle dark mode">
+                <i id="darkModeIcon" class="fas fa-moon"></i>
+            </button>
+            <button id="refreshButton" class="btn btn-outline-light" title="Refresh products">
+                <i class="fas fa-sync-alt"></i>
+            </button>
+            <a href="index.html" class="btn position-relative wishlist-btn" aria-label="View wishlist">
+                <i class="fa fa-heart"></i>
+                <span id="wishlist-count"
+                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                </span>
+            </a>
+            <a href="profile.html" class="ms-2" aria-label="User profile">
+                <img src="" alt="Profile Icon" style="width: 34px;">
+            </a>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <nav id="sidebar" aria-label="Product categories">
+            <h5>Categories</h5>
+            <ul class="list-unstyled mb-0">
+                <li class="active" data-category="all" tabindex="0" role="button">All</li>
+                <li data-category="laptop" tabindex="0" role="button">Laptops</li>
+                <li data-category="phone" tabindex="0" role="button">Phones</li>
+                <li data-category="tablet" tabindex="0" role="button">Tablets</li>
+                <li data-category="wearable" tabindex="0" role="button">Wearables</li>
+                <li data-category="pc" tabindex="0" role="button">PCs</li>
+                <li data-category="display" tabindex="0" role="button">Displays</li>
+                <li data-category="speaker" tabindex="0" role="button">Speakers</li>
+                <li data-category="cable" tabindex="0" role="button">Cables/Adapters</li>
+                <li data-category="accessory" tabindex="0" role="button">Accessories</li>
+                <li data-category="component" tabindex="0" role="button">Components</li>
+                <li data-category="other" tabindex="0" role="button">Other...</li>
+            </ul>
+        </nav>
+<main class="container">
+  <section class="product-results row">
+  </section>
+</main>
+    </div>
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p>&copy; 2025 PrismPick. All rights reserved.</p>
+            <p class="small">Product data curated via AI. PrismScore™ is a proprietary value metric.</p>
+        </div>
+    </footer>
+    <script src="java.js" defer></script>
+</body>
+
+</html>
